@@ -1,0 +1,13 @@
+
+nome = input("Qual o seu nome? ")
+print("Ola, " + nome + "! bem-vindo ao mundo da programacao!")
+idade = input("Qual a sua idade? ")
+print("Voce tem " + idade + " anos.")
+serie_favorita = input("Qual a sua serie favorita? ")
+print("A sua serie favorita e " + serie_favorita + ".")
+turma = input("Qual a sua turma? ")
+print("Voce esta na turma " + turma + ".")
+data_de_nascimento = input("Qual a sua data de nascimento? ")
+print("Voce nasceu em " + data_de_nascimento + ".")
+cpf = input("Qual o seu CPF? ")
+print("O seu CPF e " + cpf + ".")
